@@ -236,21 +236,31 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cd-terracotta);
   margin-left: auto; flex-shrink: 0;
 }
 .tour-category[open] .tour-summary::after { content: '\2212'; }
-.tour-body { padding: 4px 22px 20px; }
+.tour-body { padding: 4px 22px 22px; }
+.tour-shot { border-radius: 6px; overflow: hidden; border: 1px solid var(--cd-ink-08); margin-bottom: 18px; }
+.tour-shot img { width: 100%; display: block; }
 .tour-item { padding: 14px 0; border-top: 1px solid var(--cd-ink-08); }
 .tour-item:first-child { border-top: none; }
 .tour-item h5 { font-size: 15.5px; font-weight: 600; margin-bottom: 5px; color: var(--cd-ink); }
 .tour-item p { font-size: 14.5px; color: var(--cd-ink-70); line-height: 1.6; }
 
+/* ===== Coming soon ===== */
+.badge-soon {
+  display: inline-block; font-family: var(--cd-font-mono); font-size: 10.5px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--cd-sage); background: var(--cd-sage-soft);
+  border: 1px solid rgba(132,148,132,0.35); border-radius: 3px; padding: 4px 9px; margin-bottom: 14px;
+}
+.card.card-soon { opacity: 0.92; }
+.card.card-soon .card-eyebrow { color: var(--cd-sage); }
+
 /* ===== See it in action (product screenshots) ===== */
-.shot-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 22px; align-items: start; }
-@media (max-width: 860px) { .shot-grid { grid-template-columns: 1fr; } }
+.shot-grid { display: flex; flex-direction: column; gap: 28px; }
 .shot-card {
   background: var(--cd-paper-warm); border: 1px solid var(--cd-ink-08); border-radius: 8px;
   overflow: hidden;
 }
 .shot-card img { width: 100%; display: block; }
-.shot-caption { padding: 14px 18px; font-size: 13.5px; color: var(--cd-ink-70); font-family: var(--cd-font-mono); letter-spacing: 0.02em; }
+.shot-caption { padding: 16px 20px; font-size: 14px; color: var(--cd-ink-70); font-family: var(--cd-font-mono); letter-spacing: 0.02em; }
 .shot-note {
   font-family: var(--cd-font-mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
   color: var(--cd-sage); margin-top: 10px;
